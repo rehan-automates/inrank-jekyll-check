@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Shaping and scoring a loaf
+title: Shaping and Scoring a Sourdough Loaf
 image: /assets/loaves.png
 ---
 Shaping is where a dough gets its tension. A well-shaped loaf holds its height in the oven; a slack one spreads sideways.
