@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Menu
+title: Bakery Menu | Lantern Hill Bakery
 ---
 # Menu
 
