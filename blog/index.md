@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Journal
+title: Bakery Journal | Lantern Hill Bakery
 ---
 # Journal
 
