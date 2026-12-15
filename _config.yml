@@ -1,0 +1,6 @@
+title: Lantern Hill Bakery
+description: A neighbourhood sourdough bakery in Millbrook.
+url: https://rehan-automates.github.io
+baseurl: /inrank-jekyll-check
+permalink: /blog/:title/
+plugins: []
