@@ -1,6 +1,6 @@
 ---
 layout: default
-title: About Lantern Hill Bakery, the neighbourhood sourdough bakery in Millbrook baking with a wood-fired oven since 2013
+title: About Lantern Hill Bakery in Millbrook
 description: A neighbourhood sourdough bakery in Millbrook.
 ---
 # About us
