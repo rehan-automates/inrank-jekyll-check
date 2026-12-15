@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Journal
+title: Bakery Journal
+description: "Read the Lantern Hill Bakery journal for stories and articles from the bakery."
 ---
 # Journal
 

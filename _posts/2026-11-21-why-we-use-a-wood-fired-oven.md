@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Why we use a wood-fired oven
+title: Why We Use a Wood-Fired Oven | Bakery Journal
 description: What a wood-fired oven does to a crust that a gas oven cannot.
 image: /assets/oven.png
 ---

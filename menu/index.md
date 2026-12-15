@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Menu
+title: Bakery Menu
+description: "Browse the bakery menu from Lantern Hill Bakery."
 ---
 # Menu
 
