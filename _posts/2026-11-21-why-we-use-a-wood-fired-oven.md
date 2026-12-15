@@ -3,6 +3,7 @@ layout: post
 title: Why we use a wood-fired oven
 description: What a wood-fired oven does to a crust that a gas oven cannot.
 image: /assets/oven.png
+image_alt: Oven
 ---
 Our oven is a brick dome that takes four hours to heat and holds its temperature for most of the day. We load it twice, once for loaves and once for pastries.
 
