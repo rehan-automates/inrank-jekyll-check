@@ -5,7 +5,7 @@ description: "Discover Lantern Hill Bakery, with sourdough baked every morning i
 ---
 # Sourdough baked every morning in Millbrook
 
-![Loaves cooling on the rack]({{ '/assets/loaves.png' | relative_url }})
+<img src="{{ '/assets/loaves.png' | relative_url }}" alt="Loaves cooling on the rack" width="1000" height="560">
 
 We bake sourdough loaves, seeded rolls and a small range of pastries in a wood-fired oven at the back of our shop on Mill Street. Doors open at seven and the first loaves are out by half past.
 
