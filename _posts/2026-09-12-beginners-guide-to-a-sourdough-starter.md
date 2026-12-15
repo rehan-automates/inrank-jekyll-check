@@ -2,6 +2,7 @@
 layout: post
 title: Beginner's guide to a sourdough starter
 image: /assets/starter.png
+description: Learn what you need to start a sourdough starter and follow a simple day-by-day guide.
 ---
 A sourdough starter is flour and water that has been left long enough for wild yeast and bacteria to settle in. It looks like nothing for the first few days, and then one morning it is bubbling.
 
