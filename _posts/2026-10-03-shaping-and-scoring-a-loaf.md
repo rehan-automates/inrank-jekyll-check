@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Shaping and scoring a loaf
+title: "Shaping and Scoring a Loaf: A Guide"
 image: /assets/loaves.png
 image_alt: Loaves
 ---
