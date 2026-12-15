@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Lantern Hill Bakery | Millbrook Sourdough
+description: "Discover Lantern Hill Bakery, with sourdough baked every morning in Millbrook."
 ---
 # Sourdough baked every morning in Millbrook
 
