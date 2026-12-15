@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Lantern Hill Bakery
+title: Lantern Hill Bakery | Sourdough in Millbrook
 ---
 # Sourdough baked every morning in Millbrook
 
